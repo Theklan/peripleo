@@ -20,3 +20,51 @@
     { "pattern": "sws.geonames.org", "img": null, "label": "GeoNames" }
   ]
 }
+{
+  "initial_bounds": [
+    -2.98,
+    42.99,
+    -2.12,
+    43.36
+  ],
+  "map_style": "./map-style-OSM.json",
+  "welcome_message": "welcome.md",
+  "data": [
+    {
+      "name": "Larrañaga familia",
+      "format": "LINKED_PLACES",
+      "src": "./data/familia.lp.json",
+      "attribution": "Larrañaga familiaren zuhaitza, 2026"
+    }
+  ],
+  "facets": [
+    {
+      "name": "mendea",
+      "path": [
+        "properties",
+        "mendea"
+      ]
+    },
+    {
+      "name": "herria",
+      "path": [
+        "properties",
+        "herria"
+      ]
+    },
+    {
+      "name": "abizena",
+      "path": [
+        "properties",
+        "abizena"
+      ]
+    },
+    {
+      "name": "egiaztapena",
+      "path": [
+        "properties",
+        "egiaztapena"
+      ]
+    }
+  ]
+}
