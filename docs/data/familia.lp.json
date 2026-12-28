@@ -3,6 +3,246 @@
  "@context": "https://raw.githubusercontent.com/LinkedPasts/linked-places/master/linkedplaces-context-v1.1.jsonld",
  "features": [
   {
+   "@id": "larranaga-ec1",
+   "type": "Feature",
+   "properties": {
+    "title": "Joseph Echaniz",
+    "herria": "Azpeitia",
+    "mendea": "Datarik gabe",
+    "abizena": "Echaniz",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Joseph Echaniz"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.267,
+     43.183
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Azpeitia (ustez)"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.183&mlon=-2.267#map=14/43.183/-2.267",
+     "label": "Azpeitia OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-ec2",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Egaña",
+    "herria": "Azpeitia",
+    "mendea": "Datarik gabe",
+    "abizena": "Egaña",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Maria Egaña"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.26689,
+     43.1821
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Azpeitia (ustez)"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.183&mlon=-2.267#map=14/43.183/-2.267",
+     "label": "Azpeitia OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-bd1",
+   "type": "Feature",
+   "properties": {
+    "title": "Thomas Badiola",
+    "herria": "Azkoitia",
+    "mendea": "Datarik gabe",
+    "abizena": "Badiola",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Thomas Badiola"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.311,
+     43.179
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Azkoitia (ustez)"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-bd2",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Ygnacia Larrañaga",
+    "herria": "Azkoitia",
+    "mendea": "Datarik gabe",
+    "abizena": "Larrañaga",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Maria Ygnacia Larrañaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31089,
+     43.1781
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Azkoitia (ustez)"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-bd3",
+   "type": "Feature",
+   "properties": {
+    "title": "Antonio Badiola",
+    "herria": "Azkoitia",
+    "mendea": "Datarik gabe",
+    "abizena": "Badiola",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Antonio Badiola"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.30994,
+     43.18001
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Azkoitia (ustez)"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-bd4",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Ana Larrañaga",
+    "herria": "Azkoitia",
+    "mendea": "Datarik gabe",
+    "abizena": "Larrañaga",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Maria Ana Larrañaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.3131,
+     43.17873
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Azkoitia (ustez)"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ]
+  },
+  {
    "@id": "larranaga-ga1",
    "type": "Feature",
    "properties": {
@@ -1926,8 +2166,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.311,
-     43.179
+     -2.30892,
+     43.17803
     ]
    },
    "descriptions": [
@@ -2024,8 +2264,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.267,
-     43.183
+     -2.26594,
+     43.18401
     ]
    },
    "descriptions": [
@@ -2122,8 +2362,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.26689,
-     43.1821
+     -2.2691,
+     43.18273
     ]
    },
    "descriptions": [
@@ -2171,8 +2411,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.26594,
-     43.18401
+     -2.26492,
+     43.18203
     ]
    },
    "descriptions": [
@@ -2220,8 +2460,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.2691,
-     43.18273
+     -2.26772,
+     43.18494
     ]
    },
    "descriptions": [
@@ -2269,8 +2509,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31089,
-     43.1781
+     -2.31172,
+     43.18094
     ]
    },
    "descriptions": [
@@ -2309,8 +2549,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30994,
-     43.18001
+     -2.31239,
+     43.17704
     ]
    },
    "descriptions": [
@@ -2901,8 +3141,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.3131,
-     43.17873
+     -2.30794,
+     43.17982
     ]
    },
    "descriptions": [
@@ -3048,8 +3288,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30892,
-     43.17803
+     -2.31422,
+     43.17997
     ]
    },
    "descriptions": [
@@ -3097,8 +3337,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31172,
-     43.18094
+     -2.30943,
+     43.17655
     ]
    },
    "descriptions": [
@@ -3293,8 +3533,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31239,
-     43.17704
+     -2.30983,
+     43.18172
     ]
    },
    "descriptions": [
@@ -3342,8 +3582,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30794,
-     43.17982
+     -2.31454,
+     43.1775
     ]
    },
    "descriptions": [
@@ -3391,8 +3631,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31422,
-     43.17997
+     -2.30683,
+     43.17833
     ]
    },
    "descriptions": [
@@ -3412,6 +3652,55 @@
      {
       "start": {
        "in": "1737-09-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-98",
+   "type": "Feature",
+   "properties": {
+    "title": "Thomas Badiola Larrañaga (1709)",
+    "herria": "Azkoitia",
+    "mendea": "XVIII. mendea",
+    "abizena": "Badiola",
+    "egiaztapena": "Zalantzazkoa"
+   },
+   "names": [
+    {
+     "toponym": "Thomas Badiola Larrañaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31356,
+     43.18165
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza edo bataioa: 1709-02-10. Azkoitia. 1736-09-16an ezkondu, Azkoitian. Litekeena: izen bereko beste bataio bat dago, 1705ekoa, baina semeetako bat Antonio da, aitona bezala"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1709-02-10"
       }
      }
     ]
@@ -3440,8 +3729,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30943,
-     43.17655
+     -2.31159,
+     43.17566
     ]
    },
    "descriptions": [
@@ -3489,8 +3778,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.26492,
-     43.18203
+     -2.26839,
+     43.18104
     ]
    },
    "descriptions": [
@@ -3510,6 +3799,55 @@
      {
       "start": {
        "in": "1669-02-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-104",
+   "type": "Feature",
+   "properties": {
+    "title": "Ygnacio Echaniz Egaña (1688)",
+    "herria": "Azpeitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Echaniz",
+    "egiaztapena": "Zalantzazkoa"
+   },
+   "names": [
+    {
+     "toponym": "Ygnacio Echaniz Egaña"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.26394,
+     43.18382
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza edo bataioa: 1688-01-12. Azpeitia. 1712-08-28an ezkondu, Azpeitian. Urrestillan bataiatua. Litekeena: hautagaien artean bakarrak du aita Joseph, eta Ygnaciok bi semeri jarri zien izen hori"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.183&mlon=-2.267#map=14/43.183/-2.267",
+     "label": "Azpeitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1688-01-12"
       }
      }
     ]
@@ -3538,8 +3876,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.26772,
-     43.18494
+     -2.27022,
+     43.18397
     ]
    },
    "descriptions": [
@@ -3587,8 +3925,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.26839,
-     43.18104
+     -2.26543,
+     43.18055
     ]
    },
    "descriptions": [
@@ -3636,8 +3974,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.26394,
-     43.18382
+     -2.26583,
+     43.18572
     ]
    },
    "descriptions": [
@@ -3734,8 +4072,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.27022,
-     43.18397
+     -2.27054,
+     43.1815
     ]
    },
    "descriptions": [
@@ -3783,8 +4121,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.26543,
-     43.18055
+     -2.26283,
+     43.18233
     ]
    },
    "descriptions": [
@@ -3881,8 +4219,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30983,
-     43.18172
+     -2.30735,
+     43.18125
     ]
    },
    "descriptions": [
@@ -3930,8 +4268,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31454,
-     43.1775
+     -2.31593,
+     43.17915
     ]
    },
    "descriptions": [
@@ -3979,8 +4317,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30683,
-     43.17833
+     -2.3074,
+     43.17638
     ]
    },
    "descriptions": [
@@ -4028,8 +4366,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31356,
-     43.18165
+     -2.31124,
+     43.18281
     ]
    },
    "descriptions": [
@@ -4077,8 +4415,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31159,
-     43.17566
+     -2.31444,
+     43.17599
     ]
    },
    "descriptions": [
@@ -4126,8 +4464,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30735,
-     43.18125
+     -2.30554,
+     43.17954
     ]
    },
    "descriptions": [
@@ -4175,8 +4513,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31593,
-     43.17915
+     -2.31564,
+     43.18136
     ]
    },
    "descriptions": [
@@ -4224,8 +4562,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.3074,
-     43.17638
+     -2.30973,
+     43.17488
     ]
    },
    "descriptions": [
@@ -4273,8 +4611,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31124,
-     43.18281
+     -2.30806,
+     43.18274
     ]
    },
    "descriptions": [
@@ -4322,8 +4660,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.26583,
-     43.18572
+     -2.26956,
+     43.18565
     ]
    },
    "descriptions": [
@@ -4371,8 +4709,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.27054,
-     43.1815
+     -2.26759,
+     43.17966
     ]
    },
    "descriptions": [
@@ -5195,8 +5533,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31444,
-     43.17599
+     -2.31675,
+     43.17766
     ]
    },
    "descriptions": [
@@ -5293,8 +5631,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30554,
-     43.17954
+     -2.3054,
+     43.17711
     ]
    },
    "descriptions": [
@@ -5342,8 +5680,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31564,
-     43.18136
+     -2.31343,
+     43.18323
     ]
    },
    "descriptions": [
@@ -5391,8 +5729,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30973,
-     43.17488
+     -2.31317,
+     43.1746
     ]
    },
    "descriptions": [
@@ -5440,8 +5778,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30806,
-     43.18274
+     -2.30522,
+     43.18122
     ]
    },
    "descriptions": [
@@ -5489,8 +5827,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31675,
-     43.17766
+     -2.31742,
+     43.18024
     ]
    },
    "descriptions": [
@@ -5578,8 +5916,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.3054,
-     43.17711
+     -2.30735,
+     43.17485
     ]
    },
    "descriptions": [
@@ -5618,8 +5956,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31343,
-     43.18323
+     -2.30984,
+     43.18394
     ]
    },
    "descriptions": [
@@ -5667,8 +6005,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31317,
-     43.1746
+     -2.31651,
+     43.17588
     ]
    },
    "descriptions": [
@@ -5716,8 +6054,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30522,
-     43.18122
+     -2.30394,
+     43.17857
     ]
    },
    "descriptions": [
@@ -6437,8 +6775,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31742,
-     43.18024
+     -2.31588,
+     43.18285
     ]
    },
    "descriptions": [
@@ -8223,8 +8561,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30735,
-     43.17485
+     -2.31097,
+     43.17368
     ]
    },
    "descriptions": [
@@ -8272,8 +8610,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30984,
-     43.18394
+     -2.30603,
+     43.183
     ]
    },
    "descriptions": [
@@ -8293,6 +8631,55 @@
      {
       "start": {
        "in": "1736-09-21"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-258",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Ygnacia Badiola Larrañaga (1702)",
+    "herria": "Azkoitia",
+    "mendea": "XVIII. mendea",
+    "abizena": "Badiola",
+    "egiaztapena": "Zalantzazkoa"
+   },
+   "names": [
+    {
+     "toponym": "Maria Ygnacia Badiola Larrañaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31847,
+     43.1785
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza edo bataioa: 1702-08-01. Azkoitia. 1723-07-04an ezkondu, Azkoitian. Litekeena: bost hautagai zeuden, baina haren lehen semea Thomas izan zen, aitona bezala"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1702-08-01"
       }
      }
     ]
@@ -8321,8 +8708,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31651,
-     43.17588
+     -2.30495,
+     43.17565
     ]
    },
    "descriptions": [
@@ -8370,8 +8757,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30394,
-     43.17857
+     -2.31238,
+     43.18453
     ]
    },
    "descriptions": [
@@ -8419,8 +8806,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31588,
-     43.18285
+     -2.31515,
+     43.17418
     ]
    },
    "descriptions": [
@@ -8468,8 +8855,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31097,
-     43.17368
+     -2.30339,
+     43.18052
     ]
    },
    "descriptions": [
@@ -8566,8 +8953,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30603,
-     43.183
+     -2.31811,
+     43.18166
     ]
    },
    "descriptions": [
@@ -8615,8 +9002,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31847,
-     43.1785
+     -2.30819,
+     43.17347
     ]
    },
    "descriptions": [
@@ -8664,8 +9051,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30495,
-     43.17565
+     -2.30792,
+     43.18453
     ]
    },
    "descriptions": [
@@ -8713,8 +9100,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31238,
-     43.18453
+     -2.31847,
+     43.17642
     ]
    },
    "descriptions": [
@@ -8762,8 +9149,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31515,
-     43.17418
+     -2.30301,
+     43.1772
     ]
    },
    "descriptions": [
@@ -8811,8 +9198,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30339,
-     43.18052
+     -2.31527,
+     43.18432
     ]
    },
    "descriptions": [
@@ -8860,8 +9247,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31811,
-     43.18166
+     -2.31279,
+     43.1729
     ]
    },
    "descriptions": [
@@ -8909,8 +9296,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30819,
-     43.17347
+     -2.30396,
+     43.18265
     ]
    },
    "descriptions": [
@@ -8958,8 +9345,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30792,
-     43.18453
+     -2.31965,
+     43.17979
     ]
    },
    "descriptions": [
@@ -9007,8 +9394,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31847,
-     43.17642
+     -2.30529,
+     43.1741
     ]
    },
    "descriptions": [
@@ -9056,8 +9443,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30301,
-     43.1772
+     -2.31067,
+     43.18549
     ]
    },
    "descriptions": [
@@ -9105,8 +9492,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31527,
-     43.18432
+     -2.3173,
+     43.17433
     ]
    },
    "descriptions": [
@@ -9595,8 +9982,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31279,
-     43.1729
+     -2.30195,
+     43.17934
     ]
    },
    "descriptions": [
@@ -9644,8 +10031,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30396,
-     43.18265
+     -2.31805,
+     43.18325
     ]
    },
    "descriptions": [
@@ -9693,8 +10080,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31965,
-     43.17979
+     -2.30973,
+     43.17233
     ]
    },
    "descriptions": [
@@ -9742,8 +10129,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.30529,
-     43.1741
+     -2.30572,
+     43.1846
     ]
    },
    "descriptions": [
@@ -10450,8 +10837,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.31067,
-     43.18549
+     -2.32015,
+     43.17746
     ]
    },
    "descriptions": [
@@ -10499,8 +10886,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -2.3173,
-     43.17433
+     -2.30276,
+     43.17559
     ]
    },
    "descriptions": [
