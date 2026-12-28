@@ -1,0 +1,8343 @@
+{
+ "type": "FeatureCollection",
+ "@context": "https://raw.githubusercontent.com/LinkedPasts/linked-places/master/linkedplaces-context-v1.1.jsonld",
+ "features": [
+  {
+   "@id": "larranaga-001",
+   "type": "Feature",
+   "properties": {
+    "title": "Evaristo Larrañaga Bilbao",
+    "herria": "Larrabetzu",
+    "mendea": "Datarik gabe",
+    "abizena": "Larrañaga",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Evaristo Larrañaga Bilbao"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.797,
+     43.262
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Larrabetzu"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.262&mlon=-2.797#map=14/43.262/-2.797",
+     "label": "Larrabetzu OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-002",
+   "type": "Feature",
+   "properties": {
+    "title": "Emilia Bilbao",
+    "herria": "Bilbo",
+    "mendea": "Datarik gabe",
+    "abizena": "Bilbao",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Emilia Bilbao"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.935,
+     43.263
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bilbo"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.263&mlon=-2.935#map=14/43.263/-2.935",
+     "label": "Bilbo OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-003",
+   "type": "Feature",
+   "properties": {
+    "title": "Jose Ygnacio Larrañaga Aizpitarte (1872)",
+    "herria": "Elgoibar",
+    "mendea": "XIX. mendea",
+    "abizena": "Larrañaga",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Jose Ygnacio Larrañaga Aizpitarte"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.417,
+     43.214
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1872-03-09. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1872-03-09"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-004",
+   "type": "Feature",
+   "properties": {
+    "title": "José Domingo Larrañaga Arrieta (1824)",
+    "herria": "Elgoibar",
+    "mendea": "XIX. mendea",
+    "abizena": "Larrañaga",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "José Domingo Larrañaga Arrieta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41791,
+     43.21461
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1824-10-11. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1824-10-11"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-005",
+   "type": "Feature",
+   "properties": {
+    "title": "Francisca Ynes Aizpitarte Rementeria (1836)",
+    "herria": "Elgoibar",
+    "mendea": "XIX. mendea",
+    "abizena": "Aizpitarte",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Francisca Ynes Aizpitarte Rementeria"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41685,
+     43.21273
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1836-04-17. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1836-04-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-006",
+   "type": "Feature",
+   "properties": {
+    "title": "Manuel Aizpitarte Araquistain (1803)",
+    "herria": "Elgoibar",
+    "mendea": "XIX. mendea",
+    "abizena": "Aizpitarte",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Manuel Aizpitarte Araquistain"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.4157,
+     43.21524
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1803-04-22. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1803-04-22"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-007",
+   "type": "Feature",
+   "properties": {
+    "title": "Manuel Azpitarte Barren Echea (1772)",
+    "herria": "Elgoibar",
+    "mendea": "XVIII. mendea",
+    "abizena": "Azpitarte",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Manuel Azpitarte Barren Echea"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41943,
+     43.21369
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1772-01-04. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1772-01-04"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-008",
+   "type": "Feature",
+   "properties": {
+    "title": "Josefa Ygnacia Araquistain Arrieta (1776)",
+    "herria": "Elgoibar",
+    "mendea": "XVIII. mendea",
+    "abizena": "Araquistain",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Josefa Ygnacia Araquistain Arrieta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41467,
+     43.21292
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1776-08-21. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1776-08-21"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-009",
+   "type": "Feature",
+   "properties": {
+    "title": "Bartolome María Azpitarte Oliden (1739)",
+    "herria": "Elgoibar",
+    "mendea": "XVIII. mendea",
+    "abizena": "Azpitarte",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Bartolome María Azpitarte Oliden"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41778,
+     43.21613
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1739-10-12. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1739-10-12"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-010",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Antonia Barren Echea Atristain (1742)",
+    "herria": "Elgoibar",
+    "mendea": "XVIII. mendea",
+    "abizena": "Barren",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Maria Antonia Barren Echea Atristain"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.4185,
+     43.21189
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1742-09-18. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1742-09-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-011",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Agueda Oliden Altuna (1705)",
+    "herria": "Elgoibar",
+    "mendea": "XVIII. mendea",
+    "abizena": "Oliden",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Maria Agueda Oliden Altuna"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41372,
+     43.21487
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1705-02-05. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1705-02-05"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-012",
+   "type": "Feature",
+   "properties": {
+    "title": "Ramus Domingo Azpitarte Ansola (1681)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Azpitarte",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Ramus Domingo Azpitarte Ansola"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.42042,
+     43.21503
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1681-03-31. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1681-03-31"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-013",
+   "type": "Feature",
+   "properties": {
+    "title": "Magdalena Ansola Arriola (1656)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Ansola",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Magdalena Ansola Arriola"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41535,
+     43.21142
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1656-10-16. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1656-10-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-014",
+   "type": "Feature",
+   "properties": {
+    "title": "Joan Ansola Çuloeta (1580)",
+    "herria": "Elgoibar",
+    "mendea": "XVI. mendea",
+    "abizena": "Ansola",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Joan Ansola Çuloeta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41578,
+     43.21685
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1580-11-24. Elgoibar. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1580-11-24"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-015",
+   "type": "Feature",
+   "properties": {
+    "title": "Ana Maria Josepha Altuna Echeverria (1683)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Altuna",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Ana Maria Josepha Altuna Echeverria"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.4207,
+     43.21244
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1683-03-19. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1683-03-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-016",
+   "type": "Feature",
+   "properties": {
+    "title": "Francisco Anttonio Barrenechea Arriola (1699)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Barrenechea",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Francisco Anttonio Barrenechea Arriola"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41266,
+     43.2133
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1699-12-15. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1699-12-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-017",
+   "type": "Feature",
+   "properties": {
+    "title": "Baptista Barrenechea Berazaluze (1668)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Barrenechea",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Baptista Barrenechea Berazaluze"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41965,
+     43.21675
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1668-04-14. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1668-04-14"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-018",
+   "type": "Feature",
+   "properties": {
+    "title": "Josepha Arriola Echaniz (1666)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Arriola",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Josepha Arriola Echaniz"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41761,
+     43.21054
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1666-11-06. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1666-11-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-019",
+   "type": "Feature",
+   "properties": {
+    "title": "Joan Ramos Arriola Muguerça (1619)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Arriola",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Joan Ramos Arriola Muguerça"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41323,
+     43.21632
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1619-04-10. Elgoibar. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1619-04-10"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-020",
+   "type": "Feature",
+   "properties": {
+    "title": "Mari Pascoal Liçundia Andonaegui (1605)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Liçundia",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Mari Pascoal Liçundia Andonaegui"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.42208,
+     43.21415
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1605-04-10. Elgoibar. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1605-04-10"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-021",
+   "type": "Feature",
+   "properties": {
+    "title": "Joan Liçundia",
+    "herria": "Elgoibar",
+    "mendea": "Datarik gabe",
+    "abizena": "Liçundia",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Joan Liçundia"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41329,
+     43.21131
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Elgoibar. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-022",
+   "type": "Feature",
+   "properties": {
+    "title": "Josepha Beraçaluçe Alçate (1646)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Beraçaluçe",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Josepha Beraçaluçe Alçate"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41725,
+     43.21792
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1646-11-22. Elgoibar. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1646-11-22"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-023",
+   "type": "Feature",
+   "properties": {
+    "title": "Domingo Beraçaluçe Sagarçurieta (1613)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Beraçaluçe",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Domingo Beraçaluçe Sagarçurieta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.42053,
+     43.21091
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1613-03-29. Elgoibar. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1613-03-29"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-024",
+   "type": "Feature",
+   "properties": {
+    "title": "Domingo Beraçaluçe",
+    "herria": "Elgoibar",
+    "mendea": "Datarik gabe",
+    "abizena": "Beraçaluçe",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Domingo Beraçaluçe"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.4114,
+     43.21455
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Elgoibar. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-025",
+   "type": "Feature",
+   "properties": {
+    "title": "Ana Sagarçurieta",
+    "herria": "Elgoibar",
+    "mendea": "Datarik gabe",
+    "abizena": "Sagarçurieta",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Ana Sagarçurieta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.42175,
+     43.21641
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Elgoibar. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-026",
+   "type": "Feature",
+   "properties": {
+    "title": "Mari Anton Curuçelaegui Galburusoro (1581)",
+    "herria": "Elgoibar",
+    "mendea": "XVI. mendea",
+    "abizena": "Curuçelaegui",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Mari Anton Curuçelaegui Galburusoro"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.4157,
+     43.20979
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1581-09-02. Elgoibar. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1581-09-02"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-027",
+   "type": "Feature",
+   "properties": {
+    "title": "Joan Curuçelaegui Echeberria",
+    "herria": "Elgoibar",
+    "mendea": "Datarik gabe",
+    "abizena": "Curuçelaegui",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Joan Curuçelaegui Echeberria"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.414,
+     43.21783
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Elgoibar. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-028",
+   "type": "Feature",
+   "properties": {
+    "title": "Domingo Araquistain Muguruza (1736)",
+    "herria": "Elgoibar",
+    "mendea": "XVIII. mendea",
+    "abizena": "Araquistain",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Domingo Araquistain Muguruza"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.42287,
+     43.21263
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1736-01-16. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1736-01-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-029",
+   "type": "Feature",
+   "properties": {
+    "title": "Micaela Muguruza Aldazabal (1699)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Muguruza",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Micaela Muguruza Aldazabal"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41129,
+     43.21207
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1699-02-27. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1699-02-27"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-030",
+   "type": "Feature",
+   "properties": {
+    "title": "Esteban Larrañaga Berozgoitia (1796)",
+    "herria": "Elgoibar",
+    "mendea": "XVIII. mendea",
+    "abizena": "Larrañaga",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Esteban Larrañaga Berozgoitia"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41947,
+     43.21831
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1796-09-03. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1796-09-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-031",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Cruz Berozgoitia Ansola (1773)",
+    "herria": "Elgoibar",
+    "mendea": "XVIII. mendea",
+    "abizena": "Berozgoitia",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Maria Cruz Berozgoitia Ansola"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41921,
+     43.20952
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1773-09-14. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1773-09-14"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-032",
+   "type": "Feature",
+   "properties": {
+    "title": "Ambrosio Ansola Eguia (1715)",
+    "herria": "Elgoibar",
+    "mendea": "XVIII. mendea",
+    "abizena": "Ansola",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Ambrosio Ansola Eguia"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41112,
+     43.21625
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1715-11-24. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1715-11-24"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-033",
+   "type": "Feature",
+   "properties": {
+    "title": "San Juan Ysa Alzolabea (1674)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Ysa",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "San Juan Ysa Alzolabea"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.42353,
+     43.21526
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1674-02-04. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1674-02-04"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-034",
+   "type": "Feature",
+   "properties": {
+    "title": "Thomas Ansola Muguerza (1692)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Ansola",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Thomas Ansola Muguerza"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41329,
+     43.20978
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1692-09-18. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1692-09-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-035",
+   "type": "Feature",
+   "properties": {
+    "title": "Polonia Eguia Zubiaurre (1688)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Eguia",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Polonia Eguia Zubiaurre"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41582,
+     43.21902
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1688-02-10. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1688-02-10"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-036",
+   "type": "Feature",
+   "properties": {
+    "title": "Joseph Eguia Murua (1657)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Eguia",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Joseph Eguia Murua"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.4226,
+     43.21083
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1657 inguruan. Elgoibar. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1657"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-037",
+   "type": "Feature",
+   "properties": {
+    "title": "Lucia Çubiaurre San Martin (1663)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Çubiaurre",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Lucia Çubiaurre San Martin"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.40984,
+     43.21357
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1663-05-02. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1663-05-02"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-038",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Eguia Lausagarreta (1612)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Eguia",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Maria Eguia Lausagarreta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.42195,
+     43.21791
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1612-12-09. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1612-12-09"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-039",
+   "type": "Feature",
+   "properties": {
+    "title": "Francisco Eguia Lausagarreta (1627)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Eguia",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Francisco Eguia Lausagarreta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41696,
+     43.2086
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1627-01-31. Elgoibar. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1627-01-31"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-040",
+   "type": "Feature",
+   "properties": {
+    "title": "Agueda Antequera Ybarra (1603)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Antequera",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Agueda Antequera Ybarra"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41196,
+     43.21805
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1603-08-02. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1603-08-02"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-041",
+   "type": "Feature",
+   "properties": {
+    "title": "Joan Antequera Garateechea (1579)",
+    "herria": "Elgoibar",
+    "mendea": "XVI. mendea",
+    "abizena": "Antequera",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Joan Antequera Garateechea"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.42457,
+     43.21349
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1579-05-07. Elgoibar. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1579-05-07"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-042",
+   "type": "Feature",
+   "properties": {
+    "title": "Mari Andres Ybarra Emasabel (1580)",
+    "herria": "Elgoibar",
+    "mendea": "XVI. mendea",
+    "abizena": "Ybarra",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Mari Andres Ybarra Emasabel"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41087,
+     43.2106
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1580-11-30. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1580-11-30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-043",
+   "type": "Feature",
+   "properties": {
+    "title": "Antonio Ansola Berdezante Elorça (1665)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Ansola",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Antonio Ansola Berdezante Elorça"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41839,
+     43.2196
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1665-03-04. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1665-03-04"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-044",
+   "type": "Feature",
+   "properties": {
+    "title": "Josepha Muguerça Nogueron (1660)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Muguerça",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Josepha Muguerça Nogueron"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.42121,
+     43.20912
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1660-05-19. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1660-05-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-045",
+   "type": "Feature",
+   "properties": {
+    "title": "San Juan Muguerça Andicano (1626)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Muguerça",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "San Juan Muguerça Andicano"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.40929,
+     43.21554
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1626-06-17. Elgoibar. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1626-06-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-046",
+   "type": "Feature",
+   "properties": {
+    "title": "Joan Muguerça Arano (1590)",
+    "herria": "Elgoibar",
+    "mendea": "XVI. mendea",
+    "abizena": "Muguerça",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Joan Muguerça Arano"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.42419,
+     43.2167
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1590 inguruan. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1590"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-047",
+   "type": "Feature",
+   "properties": {
+    "title": "San Juan Muguerça",
+    "herria": "Elgoibar",
+    "mendea": "Datarik gabe",
+    "abizena": "Muguerça",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "San Juan Muguerça"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41416,
+     43.2084
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Elgoibar. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-048",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Arano",
+    "herria": "Elgoibar",
+    "mendea": "Datarik gabe",
+    "abizena": "Arano",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Maria Arano"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41388,
+     43.21959
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Elgoibar. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-049",
+   "type": "Feature",
+   "properties": {
+    "title": "Domingo Ansola Garate (1630)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Ansola",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Domingo Ansola Garate"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.42456,
+     43.21139
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1630-03-14. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1630-03-14"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-050",
+   "type": "Feature",
+   "properties": {
+    "title": "Ana Elorça Ceceaga (1631)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Elorça",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Ana Elorça Ceceaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.40892,
+     43.21218
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1631-01-11. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1631-01-11"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-051",
+   "type": "Feature",
+   "properties": {
+    "title": "Joan Bauptista Arenas Zubizarreta (1633)",
+    "herria": "Elgoibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Arenas",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Joan Bauptista Arenas Zubizarreta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.42132,
+     43.21938
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1633-08-29. Elgoibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.214&mlon=-2.417#map=14/43.214/-2.417",
+     "label": "Elgoibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1633-08-29"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-052",
+   "type": "Feature",
+   "properties": {
+    "title": "Domingo Aizpitarte Mendiola (1661)",
+    "herria": "Mendaro",
+    "mendea": "XVII. mendea",
+    "abizena": "Aizpitarte",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Domingo Aizpitarte Mendiola"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.385,
+     43.252
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1661-06-10. Mendaro"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.252&mlon=-2.385#map=14/43.252/-2.385",
+     "label": "Mendaro OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1661-06-10"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-053",
+   "type": "Feature",
+   "properties": {
+    "title": "Polonia Echaniz Liçundia (1626)",
+    "herria": "Mendaro",
+    "mendea": "XVII. mendea",
+    "abizena": "Echaniz",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Polonia Echaniz Liçundia"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.38591,
+     43.25261
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1626-02-14. Mendaro"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.252&mlon=-2.385#map=14/43.252/-2.385",
+     "label": "Mendaro OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1626-02-14"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-054",
+   "type": "Feature",
+   "properties": {
+    "title": "Domingo Araquistain Burunda (1700)",
+    "herria": "Mendaro",
+    "mendea": "XVIII. mendea",
+    "abizena": "Araquistain",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Domingo Araquistain Burunda"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.38485,
+     43.25073
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1700-12-09. Mendaro"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.252&mlon=-2.385#map=14/43.252/-2.385",
+     "label": "Mendaro OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1700-12-09"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-055",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Juana Ansola Ysa (1749)",
+    "herria": "Mendaro",
+    "mendea": "XVIII. mendea",
+    "abizena": "Ansola",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Maria Juana Ansola Ysa"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.3837,
+     43.25324
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1749-05-21. Mendaro"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.252&mlon=-2.385#map=14/43.252/-2.385",
+     "label": "Mendaro OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1749-05-21"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-056",
+   "type": "Feature",
+   "properties": {
+    "title": "Santiago Çubiaurre Eguia (1648)",
+    "herria": "Mendaro",
+    "mendea": "XVII. mendea",
+    "abizena": "Çubiaurre",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Santiago Çubiaurre Eguia"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.38743,
+     43.25169
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1648-01-21. Mendaro. 14 urterekin ezkondu zen, eta 29rekin hil."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.252&mlon=-2.385#map=14/43.252/-2.385",
+     "label": "Mendaro OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1648-01-21"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-057",
+   "type": "Feature",
+   "properties": {
+    "title": "Juan Murua Iranzu (1606)",
+    "herria": "Mendaro",
+    "mendea": "XVII. mendea",
+    "abizena": "Murua",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Juan Murua Iranzu"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.38267,
+     43.25092
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1606-05-21. Mendaro"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.252&mlon=-2.385#map=14/43.252/-2.385",
+     "label": "Mendaro OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1606-05-21"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-058",
+   "type": "Feature",
+   "properties": {
+    "title": "Monica Ysa Maiztegui (1716)",
+    "herria": "Soraluze",
+    "mendea": "XVIII. mendea",
+    "abizena": "Ysa",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Monica Ysa Maiztegui"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.412,
+     43.175
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1716-05-04. Soraluze"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.175&mlon=-2.412#map=14/43.175/-2.412",
+     "label": "Soraluze OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1716-05-04"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-059",
+   "type": "Feature",
+   "properties": {
+    "title": "Mariana Maiztegui Urizar (1690)",
+    "herria": "Soraluze",
+    "mendea": "XVII. mendea",
+    "abizena": "Maiztegui",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Mariana Maiztegui Urizar"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41291,
+     43.17561
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1690-03-22. Soraluze"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.175&mlon=-2.412#map=14/43.175/-2.412",
+     "label": "Soraluze OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1690-03-22"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-060",
+   "type": "Feature",
+   "properties": {
+    "title": "Pedro Maiztegui Alzola (1643)",
+    "herria": "Soraluze",
+    "mendea": "XVII. mendea",
+    "abizena": "Maiztegui",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Pedro Maiztegui Alzola"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41185,
+     43.17373
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1643-02-23. Soraluze"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.175&mlon=-2.412#map=14/43.175/-2.412",
+     "label": "Soraluze OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1643-02-23"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-061",
+   "type": "Feature",
+   "properties": {
+    "title": "Domingo Maiztegui Urruzcarate (1606)",
+    "herria": "Soraluze",
+    "mendea": "XVII. mendea",
+    "abizena": "Maiztegui",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Domingo Maiztegui Urruzcarate"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.4107,
+     43.17624
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1606-04-01. Soraluze"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.175&mlon=-2.412#map=14/43.175/-2.412",
+     "label": "Soraluze OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1606-04-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-062",
+   "type": "Feature",
+   "properties": {
+    "title": "Joseph Juaquin Larrañaga Zendoia (1770)",
+    "herria": "Azkoitia",
+    "mendea": "XVIII. mendea",
+    "abizena": "Larrañaga",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Joseph Juaquin Larrañaga Zendoia"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.311,
+     43.179
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1770-03-18. Azkoitia. Azkoitiatik Elgoibarrera joan zena. Han ezkondu zen, 1795ean."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1770-03-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-063",
+   "type": "Feature",
+   "properties": {
+    "title": "Esteban Larrañaga Joarizti (1736)",
+    "herria": "Azkoitia",
+    "mendea": "XVIII. mendea",
+    "abizena": "Larrañaga",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Esteban Larrañaga Joarizti"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31191,
+     43.17961
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1736-09-21. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1736-09-21"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-064",
+   "type": "Feature",
+   "properties": {
+    "title": "Joseph Larrañaga Arenas (1703)",
+    "herria": "Azkoitia",
+    "mendea": "XVIII. mendea",
+    "abizena": "Larrañaga",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Joseph Larrañaga Arenas"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31085,
+     43.17773
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1703-11-18. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1703-11-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-065",
+   "type": "Feature",
+   "properties": {
+    "title": "Josseph Larrañaga Lizaur (1674)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Larrañaga",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Josseph Larrañaga Lizaur"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.3097,
+     43.18024
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1674-01-28. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1674-01-28"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-066",
+   "type": "Feature",
+   "properties": {
+    "title": "Josseph Larrañaga Alberdi (1645)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Larrañaga",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Josseph Larrañaga Alberdi"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31343,
+     43.17869
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1645-08-10. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1645-08-10"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-067",
+   "type": "Feature",
+   "properties": {
+    "title": "Josseph Larrañaga Azpiazu (1619)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Larrañaga",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Josseph Larrañaga Azpiazu"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.30867,
+     43.17792
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1619-03-18. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1619-03-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-068",
+   "type": "Feature",
+   "properties": {
+    "title": "Cezilia Zendoia Badiola (1739)",
+    "herria": "Azkoitia",
+    "mendea": "XVIII. mendea",
+    "abizena": "Zendoia",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Cezilia Zendoia Badiola"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31178,
+     43.18113
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1739-02-28. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1739-02-28"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-069",
+   "type": "Feature",
+   "properties": {
+    "title": "Francisco Cendoia Urteaga (1650)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Cendoia",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Francisco Cendoia Urteaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.3125,
+     43.17689
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1650-11-02. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1650-11-02"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-070",
+   "type": "Feature",
+   "properties": {
+    "title": "Luisa Eizaguirre Arteaga (1660)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Eizaguirre",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Luisa Eizaguirre Arteaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.30772,
+     43.17987
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1660-02-27. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1660-02-27"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-071",
+   "type": "Feature",
+   "properties": {
+    "title": "Fermin Eizaguirre Aguirre (1627)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Eizaguirre",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Fermin Eizaguirre Aguirre"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31442,
+     43.18003
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1627-03-26. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1627-03-26"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-072",
+   "type": "Feature",
+   "properties": {
+    "title": "Zezilia Arteaga Zubizarreta (1626)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Arteaga",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Zezilia Arteaga Zubizarreta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.30935,
+     43.17642
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1626-10-26. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1626-10-26"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-073",
+   "type": "Feature",
+   "properties": {
+    "title": "Margarita Zubizarreta Atristain (1602)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Zubizarreta",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Margarita Zubizarreta Atristain"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.30978,
+     43.18185
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1602-11-15. Azkoitia. Bi aldiz ezkondua: bi bidetatik da gure arbasoa."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1602-11-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-074",
+   "type": "Feature",
+   "properties": {
+    "title": "Celedon Zendoia Aldasoro (1620)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Zendoia",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Celedon Zendoia Aldasoro"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.3147,
+     43.17744
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1620-06-13. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1620-06-13"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-075",
+   "type": "Feature",
+   "properties": {
+    "title": "Josepha Joarizti Zubizarreta (1709)",
+    "herria": "Azkoitia",
+    "mendea": "XVIII. mendea",
+    "abizena": "Joarizti",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Josepha Joarizti Zubizarreta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.30666,
+     43.1783
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1709-07-12. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1709-07-12"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-076",
+   "type": "Feature",
+   "properties": {
+    "title": "Ana Maria Zubizarreta (1666)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Zubizarreta",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Ana Maria Zubizarreta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31365,
+     43.18175
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1666-12-15. Azkoitia. Bataio-agirian ez da aitaren nortasuna ageri."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1666-12-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-077",
+   "type": "Feature",
+   "properties": {
+    "title": "Jossepha Arenas Yriondo (1676)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Arenas",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Jossepha Arenas Yriondo"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31161,
+     43.17554
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1676-05-14. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1676-05-14"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-078",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Yriondo Zubizarreta (1639)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Yriondo",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Maria Yriondo Zubizarreta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.30723,
+     43.18132
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1639-02-01. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1639-02-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-079",
+   "type": "Feature",
+   "properties": {
+    "title": "Josefa Ygnacia Arrieta Echaniz (1732)",
+    "herria": "Azkoitia",
+    "mendea": "XVIII. mendea",
+    "abizena": "Arrieta",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Josefa Ygnacia Arrieta Echaniz"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31608,
+     43.17915
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1732-03-03. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1732-03-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-080",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Dominica Echaniz Badiola (1761)",
+    "herria": "Azkoitia",
+    "mendea": "XVIII. mendea",
+    "abizena": "Echaniz",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Maria Dominica Echaniz Badiola"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.30729,
+     43.17631
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1761-08-22. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1761-08-22"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-081",
+   "type": "Feature",
+   "properties": {
+    "title": "Joseph Echaniz Orbegozo (1727)",
+    "herria": "Azkoitia",
+    "mendea": "XVIII. mendea",
+    "abizena": "Echaniz",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Joseph Echaniz Orbegozo"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31125,
+     43.18292
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1727-05-27. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1727-05-27"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-082",
+   "type": "Feature",
+   "properties": {
+    "title": "Agustina Badiola Zendoya (1737)",
+    "herria": "Azkoitia",
+    "mendea": "XVIII. mendea",
+    "abizena": "Badiola",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Agustina Badiola Zendoya"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31453,
+     43.17591
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1737-09-06. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1737-09-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-083",
+   "type": "Feature",
+   "properties": {
+    "title": "Mariana Burunda Unanue (1666)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Burunda",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Mariana Burunda Unanue"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.3054,
+     43.17955
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1666-01-31. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1666-01-31"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-084",
+   "type": "Feature",
+   "properties": {
+    "title": "Martin Burunda Elorza (1624)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Burunda",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Martin Burunda Elorza"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31575,
+     43.18141
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1624-02-27. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1624-02-27"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-085",
+   "type": "Feature",
+   "properties": {
+    "title": "Francisco Echaniz Usabiaga (1598)",
+    "herria": "Azkoitia",
+    "mendea": "XVI. mendea",
+    "abizena": "Echaniz",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Francisco Echaniz Usabiaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.3097,
+     43.17479
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1598-12-27. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1598-12-27"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-086",
+   "type": "Feature",
+   "properties": {
+    "title": "Juan Çelayaran (1517)",
+    "herria": "Azkoitia",
+    "mendea": "XVI. mendea",
+    "abizena": "Çelayaran",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Juan Çelayaran"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.308,
+     43.18283
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1517 inguruan. Azkoitia. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1517"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-087",
+   "type": "Feature",
+   "properties": {
+    "title": "Catalina Larrune (1517)",
+    "herria": "Azkoitia",
+    "mendea": "XVI. mendea",
+    "abizena": "Larrune",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Catalina Larrune"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31687,
+     43.17763
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1517 inguruan. Azkoitia. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1517"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-088",
+   "type": "Feature",
+   "properties": {
+    "title": "Angela Larrañaga Oñederra (1730)",
+    "herria": "Azkoitia",
+    "mendea": "XVIII. mendea",
+    "abizena": "Larrañaga",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Angela Larrañaga Oñederra"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.30529,
+     43.17707
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1730-03-30. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1730-03-30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-089",
+   "type": "Feature",
+   "properties": {
+    "title": "Ana Maria Oñederra Susulupe (1700)",
+    "herria": "Azkoitia",
+    "mendea": "XVIII. mendea",
+    "abizena": "Oñederra",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Ana Maria Oñederra Susulupe"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31347,
+     43.18331
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1700-02-15. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1700-02-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-090",
+   "type": "Feature",
+   "properties": {
+    "title": "Antonia Susulupe Zubizarreta (1641)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Susulupe",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Antonia Susulupe Zubizarreta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31321,
+     43.17452
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1641-01-18. Azkoitia. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1641-01-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-091",
+   "type": "Feature",
+   "properties": {
+    "title": "Francisco Susulupe Albirdi (1602)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Susulupe",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Francisco Susulupe Albirdi"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.30512,
+     43.18125
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1602-09-15. Azkoitia. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1602-09-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-092",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Zubizarreta Madalzaeta (1602)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Zubizarreta",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Maria Zubizarreta Madalzaeta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31753,
+     43.18026
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1602 inguruan. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1602"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-093",
+   "type": "Feature",
+   "properties": {
+    "title": "Julian Arrieta Goenaga (1668)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Arrieta",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Julian Arrieta Goenaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.30729,
+     43.17478
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1668-10-20. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1668-10-20"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-094",
+   "type": "Feature",
+   "properties": {
+    "title": "Joseph Alverdi Yriondo (1660)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Alverdi",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Joseph Alverdi Yriondo"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.30982,
+     43.18402
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1660-03-27. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1660-03-27"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-095",
+   "type": "Feature",
+   "properties": {
+    "title": "Pedro Alberdi Larrañaga (1628)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Alberdi",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Pedro Alberdi Larrañaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.3166,
+     43.17583
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1628-09-02. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1628-09-02"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-096",
+   "type": "Feature",
+   "properties": {
+    "title": "Domingo Alberdi Elorza (1606)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Alberdi",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Domingo Alberdi Elorza"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.30384,
+     43.17857
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1606 inguruan. Azkoitia. 1638an Hondarribiaren defentsan aritu zen."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1606"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-097",
+   "type": "Feature",
+   "properties": {
+    "title": "Catalina Larrañaga Landa (1603)",
+    "herria": "Azkoitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Larrañaga",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Catalina Larrañaga Landa"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31595,
+     43.18291
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1603-11-30. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1603-11-30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-098",
+   "type": "Feature",
+   "properties": {
+    "title": "Pedro Alberdi Larramendi (1575)",
+    "herria": "Azkoitia",
+    "mendea": "XVI. mendea",
+    "abizena": "Alberdi",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Pedro Alberdi Larramendi"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31096,
+     43.1736
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1575 inguruan. Azkoitia. Aldacharren baserrian bizi zen."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1575"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-099",
+   "type": "Feature",
+   "properties": {
+    "title": "Francisco Larrañaga Unanue",
+    "herria": "Azkoitia",
+    "mendea": "Datarik gabe",
+    "abizena": "Larrañaga",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Francisco Larrañaga Unanue"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.30596,
+     43.18305
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Azkoitia. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-100",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Joanes Landa Arizabaleta (1577)",
+    "herria": "Azkoitia",
+    "mendea": "XVI. mendea",
+    "abizena": "Landa",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Maria Joanes Landa Arizabaleta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31857,
+     43.17849
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1577-09-22. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1577-09-22"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-101",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Martinez Arizabaleta (1552)",
+    "herria": "Azkoitia",
+    "mendea": "XVI. mendea",
+    "abizena": "Arizabaleta",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Maria Martinez Arizabaleta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.30487,
+     43.1756
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1552 inguruan. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1552"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-102",
+   "type": "Feature",
+   "properties": {
+    "title": "Andres Larrañaga Arzelus",
+    "herria": "Azkoitia",
+    "mendea": "Datarik gabe",
+    "abizena": "Larrañaga",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Andres Larrañaga Arzelus"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31239,
+     43.1846
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Azkoitia. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-103",
+   "type": "Feature",
+   "properties": {
+    "title": "Martin Otaola Madalzaeta (1564)",
+    "herria": "Azkoitia",
+    "mendea": "XVI. mendea",
+    "abizena": "Otaola",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Martin Otaola Madalzaeta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31521,
+     43.17412
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1564-01-16. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1564-01-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-104",
+   "type": "Feature",
+   "properties": {
+    "title": "Margarita Azpiazu Zabaleta (1596)",
+    "herria": "Azkoitia",
+    "mendea": "XVI. mendea",
+    "abizena": "Azpiazu",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Margarita Azpiazu Zabaleta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.30329,
+     43.18054
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1596 inguruan. Azkoitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1596"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-105",
+   "type": "Feature",
+   "properties": {
+    "title": "Juan Azpiazu Urrategi (1555)",
+    "herria": "Azkoitia",
+    "mendea": "XVI. mendea",
+    "abizena": "Azpiazu",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Juan Azpiazu Urrategi"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31819,
+     43.1817
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1555 inguruan. Azkoitia. Azpiazu etxeko jauna."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.179&mlon=-2.311#map=14/43.179/-2.311",
+     "label": "Azkoitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1555"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-106",
+   "type": "Feature",
+   "properties": {
+    "title": "Bartholome Cendoya Gurruchaga (1669)",
+    "herria": "Azpeitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Cendoya",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Bartholome Cendoya Gurruchaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.267,
+     43.183
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1669-02-17. Azpeitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.183&mlon=-2.267#map=14/43.183/-2.267",
+     "label": "Azpeitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1669-02-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-107",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Ygnacia Orbegozo Olaizola (1690)",
+    "herria": "Azpeitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Orbegozo",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Maria Ygnacia Orbegozo Olaizola"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.26791,
+     43.18361
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1690-05-23. Azpeitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.183&mlon=-2.267#map=14/43.183/-2.267",
+     "label": "Azpeitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1690-05-23"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-108",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Ygnacia Olaizola Gurruchaga (1665)",
+    "herria": "Azpeitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Olaizola",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Maria Ygnacia Olaizola Gurruchaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.26685,
+     43.18173
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1665-01-15. Azpeitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.183&mlon=-2.267#map=14/43.183/-2.267",
+     "label": "Azpeitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1665-01-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-109",
+   "type": "Feature",
+   "properties": {
+    "title": "Miguel Olaiçola Çavala (1636)",
+    "herria": "Azpeitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Olaiçola",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Miguel Olaiçola Çavala"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.2657,
+     43.18424
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1636-09-04. Azpeitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.183&mlon=-2.267#map=14/43.183/-2.267",
+     "label": "Azpeitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1636-09-04"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-110",
+   "type": "Feature",
+   "properties": {
+    "title": "Ygnaçio Olaiçola Aguirre (1610)",
+    "herria": "Azpeitia",
+    "mendea": "XVII. mendea",
+    "abizena": "Olaiçola",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Ygnaçio Olaiçola Aguirre"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.26943,
+     43.18269
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1610-02-09. Azpeitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.183&mlon=-2.267#map=14/43.183/-2.267",
+     "label": "Azpeitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1610-02-09"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-111",
+   "type": "Feature",
+   "properties": {
+    "title": "Asencio Olaiçola Eizaguirre (1582)",
+    "herria": "Azpeitia",
+    "mendea": "XVI. mendea",
+    "abizena": "Olaiçola",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Asencio Olaiçola Eizaguirre"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.26467,
+     43.18192
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1582 inguruan. Azpeitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.183&mlon=-2.267#map=14/43.183/-2.267",
+     "label": "Azpeitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1582"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-112",
+   "type": "Feature",
+   "properties": {
+    "title": "Gregorio Echaniz Aizpuru (1561)",
+    "herria": "Azpeitia",
+    "mendea": "XVI. mendea",
+    "abizena": "Echaniz",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Gregorio Echaniz Aizpuru"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.26778,
+     43.18513
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1561-03-16. Azpeitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.183&mlon=-2.267#map=14/43.183/-2.267",
+     "label": "Azpeitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1561-03-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-113",
+   "type": "Feature",
+   "properties": {
+    "title": "Domingo Echaniz Larrune (1537)",
+    "herria": "Azpeitia",
+    "mendea": "XVI. mendea",
+    "abizena": "Echaniz",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Domingo Echaniz Larrune"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.2685,
+     43.18089
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1537-11-25. Azpeitia. 81 urterekin hil zen, 1619an."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.183&mlon=-2.267#map=14/43.183/-2.267",
+     "label": "Azpeitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1537-11-25"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-114",
+   "type": "Feature",
+   "properties": {
+    "title": "Catalina Aizpuru Echaniz (1537)",
+    "herria": "Azpeitia",
+    "mendea": "XVI. mendea",
+    "abizena": "Aizpuru",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Catalina Aizpuru Echaniz"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.26372,
+     43.18387
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1537-05-21. Azpeitia"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.183&mlon=-2.267#map=14/43.183/-2.267",
+     "label": "Azpeitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1537-05-21"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-115",
+   "type": "Feature",
+   "properties": {
+    "title": "Juan Echaniz (1510)",
+    "herria": "Azpeitia",
+    "mendea": "XVI. mendea",
+    "abizena": "Echaniz",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Juan Echaniz"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.27042,
+     43.18403
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1510 inguruan. Azpeitia. Herria ustezkoa da. Azpeitiko Echaniz etxeko jauna."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.183&mlon=-2.267#map=14/43.183/-2.267",
+     "label": "Azpeitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1510"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-116",
+   "type": "Feature",
+   "properties": {
+    "title": "Joan Oyanederra Monteflorido (1582)",
+    "herria": "Azpeitia",
+    "mendea": "XVI. mendea",
+    "abizena": "Oyanederra",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Joan Oyanederra Monteflorido"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.26535,
+     43.18042
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1582-11-02. Azpeitia. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.183&mlon=-2.267#map=14/43.183/-2.267",
+     "label": "Azpeitia OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1582-11-02"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-117",
+   "type": "Feature",
+   "properties": {
+    "title": "Juan Oyanederra",
+    "herria": "Azpeitia",
+    "mendea": "Datarik gabe",
+    "abizena": "Oyanederra",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Juan Oyanederra"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.26578,
+     43.18585
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Azpeitia. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.183&mlon=-2.267#map=14/43.183/-2.267",
+     "label": "Azpeitia OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-118",
+   "type": "Feature",
+   "properties": {
+    "title": "Biuiana Gurruchaga Arezola (1640)",
+    "herria": "Beizama",
+    "mendea": "XVII. mendea",
+    "abizena": "Gurruchaga",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Biuiana Gurruchaga Arezola"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.2,
+     43.134
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1640-04-15. Beizama"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.134&mlon=-2.2#map=14/43.134/-2.2",
+     "label": "Beizama OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1640-04-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-119",
+   "type": "Feature",
+   "properties": {
+    "title": "Pedro Alberdi",
+    "herria": "Beizama",
+    "mendea": "Datarik gabe",
+    "abizena": "Alberdi",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Pedro Alberdi"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.20091,
+     43.13461
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Beizama. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.134&mlon=-2.2#map=14/43.134/-2.2",
+     "label": "Beizama OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-120",
+   "type": "Feature",
+   "properties": {
+    "title": "Pedro Ganchaegui Olaverria (1616)",
+    "herria": "Bergara",
+    "mendea": "XVII. mendea",
+    "abizena": "Ganchaegui",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Pedro Ganchaegui Olaverria"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.414,
+     43.118
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1616-01-20. Bergara"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.118&mlon=-2.414#map=14/43.118/-2.414",
+     "label": "Bergara OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1616-01-20"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-121",
+   "type": "Feature",
+   "properties": {
+    "title": "San Juan Ganchaegui",
+    "herria": "Bergara",
+    "mendea": "Datarik gabe",
+    "abizena": "Ganchaegui",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "San Juan Ganchaegui"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41491,
+     43.11861
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bergara. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.118&mlon=-2.414#map=14/43.118/-2.414",
+     "label": "Bergara OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-122",
+   "type": "Feature",
+   "properties": {
+    "title": "Martin Ganchaegui",
+    "herria": "Bergara",
+    "mendea": "Datarik gabe",
+    "abizena": "Ganchaegui",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Martin Ganchaegui"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41385,
+     43.11673
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bergara. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.118&mlon=-2.414#map=14/43.118/-2.414",
+     "label": "Bergara OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-123",
+   "type": "Feature",
+   "properties": {
+    "title": "Marina Perez Olaverria",
+    "herria": "Bergara",
+    "mendea": "Datarik gabe",
+    "abizena": "Olaverria",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Marina Perez Olaverria"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.4127,
+     43.11924
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bergara. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.118&mlon=-2.414#map=14/43.118/-2.414",
+     "label": "Bergara OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-124",
+   "type": "Feature",
+   "properties": {
+    "title": "Francisca Urizar Otamendi (1657)",
+    "herria": "Bergara",
+    "mendea": "XVII. mendea",
+    "abizena": "Urizar",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Francisca Urizar Otamendi"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41643,
+     43.11769
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1657 inguruan. Bergara"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.118&mlon=-2.414#map=14/43.118/-2.414",
+     "label": "Bergara OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1657"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-125",
+   "type": "Feature",
+   "properties": {
+    "title": "Mariana Lizaur Narbaiza (1643)",
+    "herria": "Elosua",
+    "mendea": "XVII. mendea",
+    "abizena": "Lizaur",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Mariana Lizaur Narbaiza"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.36,
+     43.137
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1643-02-22. Elosua"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.137&mlon=-2.36#map=14/43.137/-2.36",
+     "label": "Elosua OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1643-02-22"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-126",
+   "type": "Feature",
+   "properties": {
+    "title": "Mariana Narbaiça Arteaga (1616)",
+    "herria": "Elosua",
+    "mendea": "XVII. mendea",
+    "abizena": "Narbaiça",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Mariana Narbaiça Arteaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.36091,
+     43.13761
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1616-12-31. Elosua. Narbaiza etxeko familia, Elosuan."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.137&mlon=-2.36#map=14/43.137/-2.36",
+     "label": "Elosua OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1616-12-31"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-127",
+   "type": "Feature",
+   "properties": {
+    "title": "Martin Narbaiça Larrinaga (1585)",
+    "herria": "Elosua",
+    "mendea": "XVI. mendea",
+    "abizena": "Narbaiça",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Martin Narbaiça Larrinaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.35985,
+     43.13573
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1585-03-03. Elosua. Narbaiza etxeko familia, Elosuan."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.137&mlon=-2.36#map=14/43.137/-2.36",
+     "label": "Elosua OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1585-03-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-128",
+   "type": "Feature",
+   "properties": {
+    "title": "Domingo Narbaiça Lausagarreta (1552)",
+    "herria": "Elosua",
+    "mendea": "XVI. mendea",
+    "abizena": "Narbaiça",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Domingo Narbaiça Lausagarreta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.3587,
+     43.13824
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1552-12-18. Elosua. Narbaiza etxeko familia, Elosuan."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.137&mlon=-2.36#map=14/43.137/-2.36",
+     "label": "Elosua OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1552-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-129",
+   "type": "Feature",
+   "properties": {
+    "title": "Domingo Narbaiça Aguirre",
+    "herria": "Elosua",
+    "mendea": "Datarik gabe",
+    "abizena": "Narbaiça",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Domingo Narbaiça Aguirre"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.36243,
+     43.13669
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Elosua. Narbaiza etxeko familia, Elosuan."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.137&mlon=-2.36#map=14/43.137/-2.36",
+     "label": "Elosua OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-130",
+   "type": "Feature",
+   "properties": {
+    "title": "Pedro Narbayça (1502)",
+    "herria": "Elosua",
+    "mendea": "XVI. mendea",
+    "abizena": "Narbayça",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Pedro Narbayça"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.35767,
+     43.13592
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1502 inguruan. Elosua. Narbaiza etxeko familia, Elosuan. Etxe horretako agure batek sorginen orraziak ikusi zituela kontatzen zuen."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.137&mlon=-2.36#map=14/43.137/-2.36",
+     "label": "Elosua OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1502"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-131",
+   "type": "Feature",
+   "properties": {
+    "title": "Domingo Narbayça (1475)",
+    "herria": "Elosua",
+    "mendea": "XV. mendea",
+    "abizena": "Narbayça",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Domingo Narbayça"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.36078,
+     43.13913
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1475 inguruan. Elosua. Herria ustezkoa da. Narbaiza etxeko familia, Elosuan. Etxe horretako agure batek sorginen orraziak ikusi zituela kontatzen zuen."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.137&mlon=-2.36#map=14/43.137/-2.36",
+     "label": "Elosua OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1475"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-132",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Ygnacia Alverdi Lascurayn (1684)",
+    "herria": "Elosua",
+    "mendea": "XVII. mendea",
+    "abizena": "Alverdi",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Maria Ygnacia Alverdi Lascurayn"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.3615,
+     43.13489
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1684-02-21. Elosua"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.137&mlon=-2.36#map=14/43.137/-2.36",
+     "label": "Elosua OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1684-02-21"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-133",
+   "type": "Feature",
+   "properties": {
+    "title": "Ursola Lascurain Ganchaegui (1664)",
+    "herria": "Elosua",
+    "mendea": "XVII. mendea",
+    "abizena": "Lascurain",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Ursola Lascurain Ganchaegui"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.35672,
+     43.13787
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1664-06-26. Elosua"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.137&mlon=-2.36#map=14/43.137/-2.36",
+     "label": "Elosua OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1664-06-26"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-134",
+   "type": "Feature",
+   "properties": {
+    "title": "Marina Ganchaegui Jauregui (1643)",
+    "herria": "Elosua",
+    "mendea": "XVII. mendea",
+    "abizena": "Ganchaegui",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Marina Ganchaegui Jauregui"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.36342,
+     43.13803
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1643-12-10. Elosua. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.137&mlon=-2.36#map=14/43.137/-2.36",
+     "label": "Elosua OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1643-12-10"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-135",
+   "type": "Feature",
+   "properties": {
+    "title": "Ana Jauregui Larrinaga",
+    "herria": "Elosua",
+    "mendea": "Datarik gabe",
+    "abizena": "Jauregui",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Ana Jauregui Larrinaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.35835,
+     43.13442
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Elosua. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.137&mlon=-2.36#map=14/43.137/-2.36",
+     "label": "Elosua OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-136",
+   "type": "Feature",
+   "properties": {
+    "title": "Julian Andres Arrieta Alberdi (1704)",
+    "herria": "Elosua",
+    "mendea": "XVIII. mendea",
+    "abizena": "Arrieta",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Julian Andres Arrieta Alberdi"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.35878,
+     43.13985
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1704-01-29. Elosua. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.137&mlon=-2.36#map=14/43.137/-2.36",
+     "label": "Elosua OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1704-01-29"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-137",
+   "type": "Feature",
+   "properties": {
+    "title": "Mariana Elorriaga Elussa (1613)",
+    "herria": "Elosua",
+    "mendea": "XVII. mendea",
+    "abizena": "Elorriaga",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Mariana Elorriaga Elussa"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.3637,
+     43.13544
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1613-09-06. Elosua. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.137&mlon=-2.36#map=14/43.137/-2.36",
+     "label": "Elosua OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1613-09-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-138",
+   "type": "Feature",
+   "properties": {
+    "title": "Santos Elorriaga Soraiz",
+    "herria": "Elosua",
+    "mendea": "Datarik gabe",
+    "abizena": "Elorriaga",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Santos Elorriaga Soraiz"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.35566,
+     43.1363
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Elosua. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.137&mlon=-2.36#map=14/43.137/-2.36",
+     "label": "Elosua OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-139",
+   "type": "Feature",
+   "properties": {
+    "title": "Domingo Larrañaga Alzola (1582)",
+    "herria": "Angiozar",
+    "mendea": "XVI. mendea",
+    "abizena": "Larrañaga",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Domingo Larrañaga Alzola"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.46,
+     43.112
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1582 inguruan. Angiozar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.112&mlon=-2.46#map=14/43.112/-2.46",
+     "label": "Angiozar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1582"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-140",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Estibaliz Çeçeaga Mondragon (1585)",
+    "herria": "Elgeta",
+    "mendea": "XVI. mendea",
+    "abizena": "Çeçeaga",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Maria Estibaliz Çeçeaga Mondragon"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.489,
+     43.137
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1585-04-02. Elgeta"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.137&mlon=-2.489#map=14/43.137/-2.489",
+     "label": "Elgeta OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1585-04-02"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-141",
+   "type": "Feature",
+   "properties": {
+    "title": "Manuela Arrieta Echaniz (1796)",
+    "herria": "Antzuola",
+    "mendea": "XVIII. mendea",
+    "abizena": "Arrieta",
+    "egiaztapena": "Bataio-agiriz berretsia"
+   },
+   "names": [
+    {
+     "toponym": "Manuela Arrieta Echaniz"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.38,
+     43.098
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1796-01-20. Antzuola"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.098&mlon=-2.38#map=14/43.098/-2.38",
+     "label": "Antzuola OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1796-01-20"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-142",
+   "type": "Feature",
+   "properties": {
+    "title": "Andres Arrieta Larrañaga (1759)",
+    "herria": "Antzuola",
+    "mendea": "XVIII. mendea",
+    "abizena": "Arrieta",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Andres Arrieta Larrañaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.38091,
+     43.09861
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1759-11-19. Antzuola"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.098&mlon=-2.38#map=14/43.098/-2.38",
+     "label": "Antzuola OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1759-11-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-143",
+   "type": "Feature",
+   "properties": {
+    "title": "Andres Arrieta Zavalo Zuazola (1734)",
+    "herria": "Antzuola",
+    "mendea": "XVIII. mendea",
+    "abizena": "Arrieta",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Andres Arrieta Zavalo Zuazola"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.37985,
+     43.09673
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1734-02-10. Antzuola"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.098&mlon=-2.38#map=14/43.098/-2.38",
+     "label": "Antzuola OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1734-02-10"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-144",
+   "type": "Feature",
+   "properties": {
+    "title": "Ygnacio Lascurain Elorriaga",
+    "herria": "Antzuola",
+    "mendea": "Datarik gabe",
+    "abizena": "Lascurain",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Ygnacio Lascurain Elorriaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.3787,
+     43.09924
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Antzuola. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.098&mlon=-2.38#map=14/43.098/-2.38",
+     "label": "Antzuola OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-145",
+   "type": "Feature",
+   "properties": {
+    "title": "Juan Lascurain Aranburu (1598)",
+    "herria": "Antzuola",
+    "mendea": "XVI. mendea",
+    "abizena": "Lascurain",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Juan Lascurain Aranburu"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.38243,
+     43.09769
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1598-11-26. Antzuola"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.098&mlon=-2.38#map=14/43.098/-2.38",
+     "label": "Antzuola OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1598-11-26"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-146",
+   "type": "Feature",
+   "properties": {
+    "title": "Juan Lascurain Garitano (1573)",
+    "herria": "Antzuola",
+    "mendea": "XVI. mendea",
+    "abizena": "Lascurain",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Juan Lascurain Garitano"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.37767,
+     43.09692
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1573-09-27. Antzuola. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.098&mlon=-2.38#map=14/43.098/-2.38",
+     "label": "Antzuola OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1573-09-27"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-147",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Joanez Aranburu Cavala (1571)",
+    "herria": "Antzuola",
+    "mendea": "XVI. mendea",
+    "abizena": "Aranburu",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Maria Joanez Aranburu Cavala"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.38078,
+     43.10013
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1571-11-08. Antzuola"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.098&mlon=-2.38#map=14/43.098/-2.38",
+     "label": "Antzuola OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1571-11-08"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-148",
+   "type": "Feature",
+   "properties": {
+    "title": "Marina Garitano",
+    "herria": "Antzuola",
+    "mendea": "Datarik gabe",
+    "abizena": "Garitano",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Marina Garitano"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.3815,
+     43.09589
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Antzuola"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.098&mlon=-2.38#map=14/43.098/-2.38",
+     "label": "Antzuola OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-149",
+   "type": "Feature",
+   "properties": {
+    "title": "Andres Liçaur Corcostegui (1612)",
+    "herria": "Oñati",
+    "mendea": "XVII. mendea",
+    "abizena": "Liçaur",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Andres Liçaur Corcostegui"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.411,
+     43.033
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1612-02-02. Oñati"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.033&mlon=-2.411#map=14/43.033/-2.411",
+     "label": "Oñati OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1612-02-02"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-150",
+   "type": "Feature",
+   "properties": {
+    "title": "Juan Lizaur Zubia (1576)",
+    "herria": "Oñati",
+    "mendea": "XVI. mendea",
+    "abizena": "Lizaur",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Juan Lizaur Zubia"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.41191,
+     43.03361
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1576-07-28. Oñati"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.033&mlon=-2.411#map=14/43.033/-2.411",
+     "label": "Oñati OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1576-07-28"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-151",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Juan Coscortegui Guridi (1574)",
+    "herria": "Legazpi",
+    "mendea": "XVI. mendea",
+    "abizena": "Coscortegui",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Maria Juan Coscortegui Guridi"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.334,
+     43.054
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1574-04-28. Legazpi"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.054&mlon=-2.334#map=14/43.054/-2.334",
+     "label": "Legazpi OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1574-04-28"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-152",
+   "type": "Feature",
+   "properties": {
+    "title": "Cathalina Usaoviaga (1571)",
+    "herria": "Zumarraga",
+    "mendea": "XVI. mendea",
+    "abizena": "Usaoviaga",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Cathalina Usaoviaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.317,
+     43.08
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1571-05-24. Zumarraga"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.08&mlon=-2.317#map=14/43.08/-2.317",
+     "label": "Zumarraga OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1571-05-24"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-153",
+   "type": "Feature",
+   "properties": {
+    "title": "Pedro Galburusoro (1520)",
+    "herria": "Zumarraga",
+    "mendea": "XVI. mendea",
+    "abizena": "Galburusoro",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Pedro Galburusoro"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31791,
+     43.08061
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1520 inguruan. Zumarraga"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.08&mlon=-2.317#map=14/43.08/-2.317",
+     "label": "Zumarraga OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1520"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-154",
+   "type": "Feature",
+   "properties": {
+    "title": "Francisco Cortaberria Sasieta (1591)",
+    "herria": "Zumarraga",
+    "mendea": "XVI. mendea",
+    "abizena": "Cortaberria",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Francisco Cortaberria Sasieta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31685,
+     43.07873
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1591-09-06. Zumarraga. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.08&mlon=-2.317#map=14/43.08/-2.317",
+     "label": "Zumarraga OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1591-09-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-155",
+   "type": "Feature",
+   "properties": {
+    "title": "Juan Cortaverria Ugarte (1570)",
+    "herria": "Zumarraga",
+    "mendea": "XVI. mendea",
+    "abizena": "Cortaverria",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Juan Cortaverria Ugarte"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.3157,
+     43.08124
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1570-04-09. Zumarraga. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.08&mlon=-2.317#map=14/43.08/-2.317",
+     "label": "Zumarraga OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1570-04-09"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-156",
+   "type": "Feature",
+   "properties": {
+    "title": "Joan Cortaverria Landaburu (1543)",
+    "herria": "Zumarraga",
+    "mendea": "XVI. mendea",
+    "abizena": "Cortaverria",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Joan Cortaverria Landaburu"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31943,
+     43.07969
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1543-01-21. Zumarraga. Cortaverria etxeko jauna. 82 urterekin hil zen."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.08&mlon=-2.317#map=14/43.08/-2.317",
+     "label": "Zumarraga OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1543-01-21"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-157",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Saraspe Muxica (1609)",
+    "herria": "Zumarraga",
+    "mendea": "XVII. mendea",
+    "abizena": "Saraspe",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Maria Saraspe Muxica"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31467,
+     43.07892
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1609-02-10. Zumarraga. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.08&mlon=-2.317#map=14/43.08/-2.317",
+     "label": "Zumarraga OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1609-02-10"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-158",
+   "type": "Feature",
+   "properties": {
+    "title": "Christoual Saraspe Aizpuru (1582)",
+    "herria": "Zumarraga",
+    "mendea": "XVI. mendea",
+    "abizena": "Saraspe",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Christoual Saraspe Aizpuru"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31778,
+     43.08213
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1582-07-10. Zumarraga. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.08&mlon=-2.317#map=14/43.08/-2.317",
+     "label": "Zumarraga OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1582-07-10"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-159",
+   "type": "Feature",
+   "properties": {
+    "title": "Joan Saraspe Muxica (1550)",
+    "herria": "Zumarraga",
+    "mendea": "XVI. mendea",
+    "abizena": "Saraspe",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Joan Saraspe Muxica"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.3185,
+     43.07789
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1550 inguruan. Zumarraga"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.08&mlon=-2.317#map=14/43.08/-2.317",
+     "label": "Zumarraga OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1550"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-160",
+   "type": "Feature",
+   "properties": {
+    "title": "Alexo Zavalo Zuazola Cortabarria (1673)",
+    "herria": "Urretxu",
+    "mendea": "XVII. mendea",
+    "abizena": "Zavalo",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Alexo Zavalo Zuazola Cortabarria"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.315,
+     43.095
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1673-07-17. Urretxu"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.095&mlon=-2.315#map=14/43.095/-2.315",
+     "label": "Urretxu OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1673-07-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-161",
+   "type": "Feature",
+   "properties": {
+    "title": "Theresa Mendizaval Jauregui (1678)",
+    "herria": "Urretxu",
+    "mendea": "XVII. mendea",
+    "abizena": "Mendizaval",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Theresa Mendizaval Jauregui"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31591,
+     43.09561
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1678-07-10. Urretxu"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.095&mlon=-2.315#map=14/43.095/-2.315",
+     "label": "Urretxu OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1678-07-10"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-162",
+   "type": "Feature",
+   "properties": {
+    "title": "Tomas Zabalo de Zuazola Echazarreta (1626)",
+    "herria": "Urretxu",
+    "mendea": "XVII. mendea",
+    "abizena": "Zabalo",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Tomas Zabalo de Zuazola Echazarreta"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31485,
+     43.09373
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1626 inguruan. Urretxu. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.095&mlon=-2.315#map=14/43.095/-2.315",
+     "label": "Urretxu OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1626"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-163",
+   "type": "Feature",
+   "properties": {
+    "title": "Catalina Cortaverria Yturbe (1636)",
+    "herria": "Urretxu",
+    "mendea": "XVII. mendea",
+    "abizena": "Cortaverria",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Catalina Cortaverria Yturbe"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.3137,
+     43.09624
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1636 inguruan. Urretxu"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.095&mlon=-2.315#map=14/43.095/-2.315",
+     "label": "Urretxu OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1636"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-164",
+   "type": "Feature",
+   "properties": {
+    "title": "Gregorio Mendizaval Saraspe (1642)",
+    "herria": "Urretxu",
+    "mendea": "XVII. mendea",
+    "abizena": "Mendizaval",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Gregorio Mendizaval Saraspe"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31743,
+     43.09469
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1642-03-12. Urretxu. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.095&mlon=-2.315#map=14/43.095/-2.315",
+     "label": "Urretxu OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1642-03-12"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-165",
+   "type": "Feature",
+   "properties": {
+    "title": "Christoval Mendizaval Herraçu (1604)",
+    "herria": "Urretxu",
+    "mendea": "XVII. mendea",
+    "abizena": "Mendizaval",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Christoval Mendizaval Herraçu"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.31267,
+     43.09392
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1604 inguruan. Urretxu. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.095&mlon=-2.315#map=14/43.095/-2.315",
+     "label": "Urretxu OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1604"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-166",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Dominga Rementeria Azpiazu",
+    "herria": "Etxebarria",
+    "mendea": "Datarik gabe",
+    "abizena": "Rementeria",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Maria Dominga Rementeria Azpiazu"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.477,
+     43.256
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Etxebarria"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.256&mlon=-2.477#map=14/43.256/-2.477",
+     "label": "Etxebarria OpenStreetMapen"
+    }
+   ]
+  },
+  {
+   "@id": "larranaga-167",
+   "type": "Feature",
+   "properties": {
+    "title": "Andres Rementeria Muguerza (1758)",
+    "herria": "Etxebarria",
+    "mendea": "XVIII. mendea",
+    "abizena": "Rementeria",
+    "egiaztapena": "Herria ustezkoa"
+   },
+   "names": [
+    {
+     "toponym": "Andres Rementeria Muguerza"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.47791,
+     43.25661
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1758-03-06. Etxebarria. Herria ustezkoa da."
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.256&mlon=-2.477#map=14/43.256/-2.477",
+     "label": "Etxebarria OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1758-03-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-168",
+   "type": "Feature",
+   "properties": {
+    "title": "Andres Rementeria Urizate (1723)",
+    "herria": "Etxebarria",
+    "mendea": "XVIII. mendea",
+    "abizena": "Rementeria",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Andres Rementeria Urizate"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.47685,
+     43.25473
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1723-05-03. Etxebarria"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.256&mlon=-2.477#map=14/43.256/-2.477",
+     "label": "Etxebarria OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1723-05-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-169",
+   "type": "Feature",
+   "properties": {
+    "title": "Maria Angela Muguerza-Aguirreoa Olasolo (1725)",
+    "herria": "Etxebarria",
+    "mendea": "XVIII. mendea",
+    "abizena": "Muguerza-Aguirreoa",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Maria Angela Muguerza-Aguirreoa Olasolo"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.4757,
+     43.25724
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1725 inguruan. Etxebarria"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.256&mlon=-2.477#map=14/43.256/-2.477",
+     "label": "Etxebarria OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1725"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-170",
+   "type": "Feature",
+   "properties": {
+    "title": "Juan Rementeria Ansotegui (1696)",
+    "herria": "Etxebarria",
+    "mendea": "XVII. mendea",
+    "abizena": "Rementeria",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Juan Rementeria Ansotegui"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.47943,
+     43.25569
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1696-02-02. Etxebarria"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.256&mlon=-2.477#map=14/43.256/-2.477",
+     "label": "Etxebarria OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1696-02-02"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-171",
+   "type": "Feature",
+   "properties": {
+    "title": "Francisca Urizate Gandiaga (1699)",
+    "herria": "Etxebarria",
+    "mendea": "XVII. mendea",
+    "abizena": "Urizate",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Francisca Urizate Gandiaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.47467,
+     43.25492
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1699-05-23. Etxebarria"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.256&mlon=-2.477#map=14/43.256/-2.477",
+     "label": "Etxebarria OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1699-05-23"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-172",
+   "type": "Feature",
+   "properties": {
+    "title": "Josepha Ansotegui Uricaaregui (1673)",
+    "herria": "Etxebarria",
+    "mendea": "XVII. mendea",
+    "abizena": "Ansotegui",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Josepha Ansotegui Uricaaregui"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.47778,
+     43.25813
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1673 inguruan. Etxebarria"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.256&mlon=-2.477#map=14/43.256/-2.477",
+     "label": "Etxebarria OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1673"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-173",
+   "type": "Feature",
+   "properties": {
+    "title": "Catalina Nogueron Mataoco (1628)",
+    "herria": "Berriatua",
+    "mendea": "XVII. mendea",
+    "abizena": "Nogueron",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Catalina Nogueron Mataoco"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.467,
+     43.309
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Bataioa edo jaiotza: 1628-06-12. Berriatua"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.309&mlon=-2.467#map=14/43.309/-2.467",
+     "label": "Berriatua OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1628-06-12"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@id": "larranaga-174",
+   "type": "Feature",
+   "properties": {
+    "title": "Bentura Rementeria Arechaga (1661)",
+    "herria": "Bolibar",
+    "mendea": "XVII. mendea",
+    "abizena": "Rementeria",
+    "egiaztapena": "Beste genealogia batetik"
+   },
+   "names": [
+    {
+     "toponym": "Bentura Rementeria Arechaga"
+    }
+   ],
+   "types": [
+    {
+     "label": "Arbasoa"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.555,
+     43.247
+    ]
+   },
+   "descriptions": [
+    {
+     "value": "Jaiotza: 1661 inguruan. Bolibar"
+    }
+   ],
+   "links": [
+    {
+     "type": "seeAlso",
+     "identifier": "https://www.openstreetmap.org/?mlat=43.247&mlon=-2.555#map=14/43.247/-2.555",
+     "label": "Bolibar OpenStreetMapen"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "1661"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
